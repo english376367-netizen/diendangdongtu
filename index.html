@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Chia Động Từ Thì Hiện Tại Đơn - Lớp 6</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+            margin-top: 0;
+        }
+        .instruction {
+            background-color: #e8f4fd;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 0 4px 4px 0;
+        }
+        .instruction strong {
+            color: #2980b9;
+        }
+        .exercise-section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 4px;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        .question-block {
+            background: #fafafa;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+        .verb-title {
+            font-size: 1.1em;
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .input-group {
+            display: inline-block;
+            margin: 5px 15px 5px 0;
+            white-space: nowrap;
+        }
+        .pronoun {
+            font-weight: bold;
+            color: #555;
+            margin-right: 5px;
+        }
+        input[type="text"] {
+            padding: 6px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 100px;
+            font-size: 0.95em;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        input[type="text"]:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 5px rgba(52,152,219,0.3);
+        }
+        .correct {
+            border-color: #2ecc71 !important;
+            background-color: #e8f8f5 !important;
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .wrong {
+            border-color: #e74c3c !important;
+            background-color: #fce4d6 !important;
+            color: #c0392b;
+            font-weight: bold;
+        }
+        .feedback {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #fdfefe;
+            border: 1px dashed #bdc3c7;
+            border-radius: 4px;
+            display: none;
+            font-size: 0.9em;
+            color: #7f8c8d;
+        }
+        .feedback-text {
+            margin: 0;
+        }
+        .action-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        button {
+            padding: 12px 30px;
+            font-size: 1em;
+            font-weight: bold;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 0 10px;
+            transition: background 0.2s;
+        }
+        .btn-submit {
+            background-color: #2ecc71;
+        }
+        .btn-submit:hover {
+            background-color: #27ae60;
+        }
+        .btn-reset {
+            background-color: #95a5a6;
+        }
+        .btn-reset:hover {
+            background-color: #7f8c8d;
+        }
+        .score-board {
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-top: 20px;
+            color: #2c3e50;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>BÀI TẬP CHIA ĐỘNG TỪ THÌ HIỆN TẠI ĐƠN</h1>
+    
+    <div class="instruction">
+        <strong>Hướng dẫn:</strong> Điền dạng đúng của động từ vào chỗ trống theo từng ngôi (chủ ngữ). Điền chữ thường, không viết hoa, không cách thừa.<br>
+        <strong>Mẫu:</strong> <span style="color: #e74c3c; font-weight: bold;">go</span> &rarr; she <u>goes</u> - they <u>go</u> - we <u>go</u> - he <u>goes</u> - it <u>goes</u> - I and you <u>go</u> - you <u>go</u>
+    </div>
+
+    <form id="quizForm">
+        
+        <!-- BÀI TẬP ĐỢT 1 & 2 -->
+        <div class="exercise-section">
+            <div class="section-title">Phần 1: Các Động Từ Từ Bài Tập Trước</div>
+            
+            <!-- 1. watch -->
+            <div class="question-block" data-verb="watch">
+                <div class="verb-title">1. watch</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="watches"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="watch"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="watch"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="watches"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="watches"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="watch"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="watch"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> "watch" kết thúc bằng đuôi <strong>-ch</strong> nên khi đi với ngôi số ít (she, he, it) ta thêm <strong>-es</strong> thành "watches". Các ngôi số nhiều giữ nguyên mẫu.</p>
+                </div>
+            </div>
+
+            <!-- 2. study -->
+            <div class="question-block" data-verb="study">
+                <div class="verb-title">2. study</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="studies"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="study"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="study"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="studies"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="studies"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="study"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="study"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> "study" kết thúc bằng phụ âm 'd' + <strong>-y</strong> nên khi đi với ngôi số ít, ta đổi "-y" thành <strong>-ies</strong> thành "studies".</p>
+                </div>
+            </div>
+
+            <!-- 3. have -->
+            <div class="question-block" data-verb="have">
+                <div class="verb-title">3. have</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="has"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="have"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="have"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="has"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="has"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="have"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="have"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> "have" là động từ bất quy tắc đặc biệt. Đi với ngôi số ít đổi thành <strong>has</strong>, số nhiều giữ nguyên là <strong>have</strong>.</p>
+                </div>
+            </div>
+
+            <!-- 4. do -->
+            <div class="question-block" data-verb="do">
+                <div class="verb-title">4. do</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="does"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="do"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="do"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="does"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="does"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="do"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="do"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> "do" kết thúc bằng chữ <strong>-o</strong> nên ngôi số ít thêm <strong>-es</strong> tạo thành "does".</p>
+                </div>
+            </div>
+
+            <!-- 5. listen -->
+            <div class="question-block" data-verb="listen">
+                <div class="verb-title">5. listen</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="listens"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="listen"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="listen"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="listens"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="listens"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="listen"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="listen"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Động từ thường kết thúc bình thường, chỉ cần thêm <strong>-s</strong> ở ngôi số ít thành "listens".</p>
+                </div>
+            </div>
+
+            <!-- 6. brush -->
+            <div class="question-block" data-verb="brush">
+                <div class="verb-title">6. brush</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="brushes"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="brush"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="brush"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="brushes"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="brushes"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="brush"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="brush"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> "brush" kết thúc bằng đuôi <strong>-sh</strong> nên khi đi với ngôi số ít ta thêm <strong>-es</strong> thành "brushes".</p>
+                </div>
+            </div>
+
+            <!-- 7. live -->
+            <div class="question-block" data-verb="live">
+                <div class="verb-title">7. live</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="lives"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="live"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="live"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="lives"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="lives"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="live"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="live"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> "live" chỉ cần thêm <strong>-s</strong> ở các ngôi số ít tạo thành "lives".</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BÀI TẬP ĐỢT 3 (DANH SÁCH TỪ MỚI YÊU CẦU) -->
+        <div class="exercise-section">
+            <div class="section-title">Phần 2: Danh Sách Động Từ Mở Rộng Kèm Quy Tắc Đuôi</div>
+            
+            <!-- 8. work -->
+            <div class="question-block" data-verb="work">
+                <div class="verb-title">8. work</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="works"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="work"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="work"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="works"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="works"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="work"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="work"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Động từ thường quy tắc cơ bản, thêm <strong>-s</strong> ở các ngôi số ít thành "works".</p>
+                </div>
+            </div>
+
+            <!-- 9. read -->
+            <div class="question-block" data-verb="read">
+                <div class="verb-title">9. read</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="reads"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="read"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="read"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="reads"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="reads"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="read"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="read"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Thêm <strong>-s</strong> với chủ ngữ số ít thành "reads". Số nhiều giữ nguyên.</p>
+                </div>
+            </div>
+
+            <!-- 10. speak -->
+            <div class="question-block" data-verb="speak">
+                <div class="verb-title">10. speak</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="speaks"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="speak"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="speak"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="speaks"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="speaks"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="speak"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="speak"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Thêm đuôi <strong>-s</strong> ở thể số ít tạo thành "speaks".</p>
+                </div>
+            </div>
+
+            <!-- 11. like -->
+            <div class="question-block" data-verb="like">
+                <div class="verb-title">11. like</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="likes"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="like"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="like"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="likes"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="likes"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="like"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="like"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Động từ đã có sẵn đuôi 'e', chỉ cần thêm đuôi <strong>-s</strong> thành "likes".</p>
+                </div>
+            </div>
+
+            <!-- 12. wash -->
+            <div class="question-block" data-verb="wash">
+                <div class="verb-title">12. wash</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="washes"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="wash"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="wash"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="washes"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="washes"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="wash"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="wash"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Kết thúc bằng <strong>-sh</strong> nên bắt buộc thêm đuôi <strong>-es</strong> ở chủ ngữ số ít thành "washes".</p>
+                </div>
+            </div>
+
+            <!-- 13. fix -->
+            <div class="question-block" data-verb="fix">
+                <div class="verb-title">13. fix</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="fixes"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="fix"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="fix"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="fixes"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="fixes"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="fix"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="fix"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Động từ kết thúc bằng chữ cái <strong>-x</strong> nên ta thêm đuôi <strong>-es</strong> thành "fixes".</p>
+                </div>
+            </div>
+
+            <!-- 14. miss -->
+            <div class="question-block" data-verb="miss">
+                <div class="verb-title">14. miss</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="misses"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="miss"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="miss"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="misses"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="misses"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="miss"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="miss"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Kết thúc bằng đuôi <strong>-s / -ss</strong> nên ta thêm đuôi <strong>-es</strong> thành "misses".</p>
+                </div>
+            </div>
+
+            <!-- 15. fly -->
+            <div class="question-block" data-verb="fly">
+                <div class="verb-title">15. fly</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="flies"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="fly"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="fly"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="flies"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="flies"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="fly"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="fly"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Đuôi gồm phụ âm 'l' + <strong>-y</strong>, đổi thành <strong>-ies</strong> ở ngôi số ít thành "flies".</p>
+                </div>
+            </div>
+
+            <!-- 16. cry -->
+            <div class="question-block" data-verb="cry">
+                <div class="verb-title">16. cry</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="cries"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="cry"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="cry"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="cries"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="cries"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="cry"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="cry"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Tương tự, phụ âm 'r' + <strong>-y</strong> nên biến đổi thành <strong>-ies</strong> thành "cries".</p>
+                </div>
+            </div>
+
+            <!-- 17. play -->
+            <div class="question-block" data-verb="play">
+                <div class="verb-title">17. play</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="plays"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="play"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="play"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="plays"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="plays"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="play"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="play"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Vì trước chữ '-y' là nguyên âm 'a' (u,e,o,a,i) nên ta <strong>chỉ cần thêm -s</strong> chứ không đổi y thành ies. Kết quả: "plays".</p>
+                </div>
+            </div>
+
+            <!-- 18. buy -->
+            <div class="question-block" data-verb="buy">
+                <div class="verb-title">18. buy</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="buys"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="buy"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="buy"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="buys"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="buys"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="buy"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="buy"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Trước '-y' là nguyên âm 'u', nên chỉ việc thêm <strong>-s</strong> thành "buys" đối với ngôi số ít.</p>
+                </div>
+            </div>
+
+            <!-- 19. say -->
+            <div class="question-block" data-verb="say">
+                <div class="verb-title">19. say</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="says"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="say"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="say"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="says"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="says"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="say"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="say"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Trước '-y' là nguyên âm 'a', chỉ việc thêm <strong>-s</strong> thành "says" đối với ngôi số ít.</p>
+                </div>
+            </div>
+
+            <!-- 20. be -->
+            <div class="question-block" data-verb="be">
+                <div class="verb-title">20. Động từ To Be (am / is / are)</div>
+                <div class="input-group"><span class="pronoun">she</span><input type="text" data-ans="is"></div>
+                <div class="input-group"><span class="pronoun">they</span><input type="text" data-ans="are"></div>
+                <div class="input-group"><span class="pronoun">we</span><input type="text" data-ans="are"></div>
+                <div class="input-group"><span class="pronoun">he</span><input type="text" data-ans="is"></div>
+                <div class="input-group"><span class="pronoun">it</span><input type="text" data-ans="is"></div>
+                <div class="input-group"><span class="pronoun">I and you</span><input type="text" data-ans="are"></div>
+                <div class="input-group"><span class="pronoun">you</span><input type="text" data-ans="are"></div>
+                <div class="feedback">
+                    <p class="feedback-text"><strong>Giải thích:</strong> Động từ "To Be" có quy tắc chia riêng: <strong>she/he/it</strong> đi với <strong>is</strong>; <strong>they/we/you</strong> đi với <strong>are</strong>. Cụm "I and you" là 2 người (số nhiều) nên đi với <strong>are</strong>.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="action-container">
+            <button type="button" class="btn-submit" onclick="checkQuiz()">Nộp Bài & Xem Đáp Án</button>
+            <button type="button" class="btn-reset" onclick="resetQuiz()">Làm Lại</button>
+        </div>
+    </form>
+
+    <div class="score-board" id="scoreBoard"></div>
+</div>
+
+<script>
+function checkQuiz() {
+    const inputs = document.querySelectorAll('#quizForm input[type="text"]');
+    let correctCount = 0;
+    let totalCount = inputs.length;
+
+    inputs.forEach(input => {
+        const userAnswer = input.value.trim().toLowerCase();
+        const correctAnswer = input.getAttribute('data-ans').trim().toLowerCase();
+
+        if (userAnswer === correctAnswer) {
+            input.className = 'correct';
+            correctCount++;
+        } else {
+            input.className = 'wrong';
+            // Điền đáp án đúng vào placeholder hoặc hiển thị để học sinh xem
+            input.value = userAnswer + " (" + correctAnswer + ")";
+        }
+    });
+
+    // Hiển thị phần giải thích
+    const feedbacks = document.querySelectorAll('.feedback');
+    feedbacks.forEach(fb => fb.style.display = 'block');
+
+    // Hiển thị điểm số
+    const scoreBoard = document.getElementById('scoreBoard');
+    scoreBoard.style.display = 'block';
+    scoreBoard.innerHTML = "Kết quả của em: " + correctCount + " / " + totalCount + " ô chính xác! (" + Math.round((correctCount/totalCount)*100) + " điểm)";
+    
+    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+}
+
+function resetQuiz() {
+    const inputs = document.querySelectorAll('#quizForm input[type="text"]');
+    inputs.forEach(input => {
+        input.value = '';
+        input.className = '';
+    });
+
+    const feedbacks = document.querySelectorAll('.feedback');
+    feedbacks.forEach(fb => fb.style.display = 'none');
+
+    const scoreBoard = document.getElementById('scoreBoard');
+    scoreBoard.style.display = 'none';
+    scoreBoard.innerHTML = '';
+}
+</script>
+
+</body>
+</html>
